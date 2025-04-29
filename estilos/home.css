@@ -22,6 +22,15 @@ main{
     position: relative;
     height: 100vh;
 }
+
+h1{
+    font: bold normal 2em "Arial";
+    text-align: center;
+    position: relative;
+    left: -380px;
+    top: 210px;
+    color: rgba(255, 255, 255, 0.808);
+}
 section#telefone{
     position: absolute;
     top: 50%;
@@ -34,9 +43,15 @@ section#telefone{
     background-size: 80%;
 }
 
+iframe#tela{
+    width: 213px;
+    height: 380px;
+    margin: 65px 49px;
+}
+
 #social{
     text-align: right;
-    padding: 80px 50px;
+    padding: 10px 100px;
 }
 
 #social a{
@@ -52,6 +67,9 @@ section#telefone{
 }
 
 #social img:hover{
-    border: 3px solid rgba(255, 255, 255, 0.781);
+    border: 2px solid rgba(255, 255, 255, 0.781);
+    transform: translate(-5px, -5px);
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.747);
+    transition: transform 0.6s, border 0.2s;
 
 }

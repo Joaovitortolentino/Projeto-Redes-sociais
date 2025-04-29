@@ -1,0 +1,11 @@
+@charset "utf-8";
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    background: url(../midias/pacote-d013/imagens/tela-home.jpg) no-repeat;
+    background-size: cover;
+}
